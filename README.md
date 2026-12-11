@@ -36,6 +36,12 @@ I'm a **Senior Data & AI Platform Engineer** with **6+ years of experience** sca
 - **Multi-Signal Intelligence:** Combines 4 telemetry signals (batch duration ratio, Kafka consumer lag, RocksDB commit latency, and executor CPU) alongside `shuffle.partitions` ceiling caps to eliminate idle compute.
 - **Tech:** `Apache Spark 4.1+` `RocksDB` `Apache Kafka` `Kubernetes Operators (Kopf)` `Prometheus`
 
+### 🦀 [delta-pulse](https://github.com/pavelchowdhury99/delta-pulse)
+*Zero-JVM, event-driven Delta Lake small-file compaction & lakehouse maintenance daemon for Kubernetes.*
+- **Sub-Second Rust Execution:** Compacts fragmented streaming partitions in-process via native delta-rs inside a lightweight pod (256Mi–1Gi RAM), eliminating expensive JVM Spark clusters and cold starts.
+- **Incremental Log Tailing & Smart Tiering:** Tracks _delta_log commits in O(Δ commits) with zero full-bucket LIST scans, using hot/warm partition cooldowns, adaptive target sizing, and crash-resilient state snapshots to avoid OCC conflicts.
+- **Tech:** Delta Lake, `delta-rs` (Rust), Python 3.11+, FastAPI, Kubernetes (KinD), S3 / MinIO, Prometheus
+
 ---
 
 ## 🛠️ Tech Arsenal
