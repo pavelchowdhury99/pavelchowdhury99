@@ -11,13 +11,15 @@
 
 ## 🚀 About Me
 
-I'm a **Senior Data & AI Platform Engineer** with **6+ years of experience** scaling real-time streaming platforms, cloud lakehouses, and enterprise Generative AI infrastructure. Currently building mission-critical data and AI platforms at **Maersk**, with prior impact across **Walmart Global Tech**, **FairMoney**, and **Unacademy**.
+I'm a **Senior Data & AI Platform Engineer** with **6+ years of experience** scaling real-time streaming platforms, cloud lakehouses, and enterprise Generative AI infrastructure. Currently working on core data and AI platform capabilities at Maersk, with earlier experience across Walmart Global Tech, FairMoney, and Unacademy.
 
-**Highlights & Impact:**
+<!-- Currently building mission-critical data and AI platforms at **Maersk**, with prior impact across **Walmart Global Tech**, **FairMoney**, and **Unacademy**. -->
+
+<!-- **Highlights & Impact:**
 - ⚡ **Real-Time at Scale:** Architected sub-second streaming ingestion & serving layers powering 99% global shipment tracking.
 - 🧠 **Enterprise GenAI & Agents:** Spearheaded AI platform adoption across **30+ engineering teams**, deploying production MCP servers and LangGraph agents that deflected 30% of support queries and slashed on-call workload by 70%.
 - 🏗️ **Multi-Tenant Platform Engineering:** Core maintainer of central data platforms supporting **100+ products**, custom Kubernetes Operators/CRDs, and Write-Audit-Publish (WAP) lakehouse governance.
-- 💰 **FinOps & Cost Engineering:** Delivered **\$2M+ in annualized cloud savings** and recovered **€1.5M in financial discrepancies** through automated reconciliation and compute optimization.
+- 💰 **FinOps & Cost Engineering:** Delivered **\$2M+ in annualized cloud savings** and recovered **€1.5M in financial discrepancies** through automated reconciliation and compute optimization. -->
 
 ---
 
