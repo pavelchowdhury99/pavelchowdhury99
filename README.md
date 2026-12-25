@@ -4,7 +4,7 @@
   
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pavel-chowdhury)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pavelchowdhury99)
-![Website](https://img.shields.io/website?style=for-the-badge&url=https%3A%2F%2Fpavel-chowdhury.vercel.app%2F)
+[![Website](https://img.shields.io/website?style=for-the-badge&url=https%3A%2F%2Fpavel-chowdhury.vercel.app%2F)](https://pavel-chowdhury.vercel.app/)
 [![Location](https://img.shields.io/badge/Bangalore-India-orange?style=for-the-badge&logo=google-maps&logoColor=white)]()
 
 </div>
