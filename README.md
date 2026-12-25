@@ -23,6 +23,12 @@ I'm a **Senior Data & AI Platform Engineer** with **6+ years of experience** sca
 
 ---
 
+
+## 🌐 Upstream Open Source Contributions
+
+### ☄️ [Apache DataFusion Comet](https://github.com/apache/datafusion-comet)
+- **([PR #7946](https://github.com/apache/datafusion-comet/pull/7946)):** Enabled native Rust-accelerated Delta Lake scans for Azure ADLS Gen2 (abfs:// / abfss://) workloads, unlocking faster query execution and lower Spark compute costs by eliminating JVM reader fallbacks while enforcing single-container authority safety (`Scala`, `Apache Spark`, `Delta Lake`, `ADLS`).
+
 ## 🏗️ Featured Open Source & Architecture Projects
 
 ### 🛡️ [kube-finops-guard](https://github.com/pavelchowdhury99/kube-finops-guard)
