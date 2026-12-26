@@ -58,25 +58,56 @@ I'm a **Senior Data & AI Platform Engineer** with **6+ years of experience** sca
 pavel = {
     "languages": ["Python", "Scala", "Java", "SQL", "JavaScript"],
     "streaming_&_data_eng": [
-        "Apache Spark (Structured Streaming)", "Apache Flink", "Apache Kafka", 
-        "Airflow", "dbt", "Presto/Trino", "Dremio", "Polars", "Dask"
+        "Apache Spark (Structured Streaming)",
+        "Apache Flink",
+        "Apache Kafka",
+        "Airflow",
+        "dbt",
+        "Presto/Trino",
+        "Dremio",
+        "Polars",
+        "Dask",
     ],
-    "lakehouses_&_formats": ["Apache Iceberg", "Delta Lake", "Apache Hudi", "Apache Paimon", "Nessie"],
+    "lakehouses_&_formats": [
+        "Apache Iceberg",
+        "Delta Lake",
+        "Apache Hudi",
+        "Apache Paimon",
+        "Nessie",
+    ],
     "ai_ml_&_agents": [
-        "LangGraph", "LangChain", "Model Context Protocol (MCP / FastMCP)", 
-        "LightRAG", "MLflow", "DeepEval", "PyTorch", "TensorFlow"
+        "LangGraph",
+        "LangChain",
+        "Model Context Protocol (MCP / FastMCP)",
+        "LightRAG",
+        "MLflow",
+        "DeepEval",
+        "PyTorch",
+        "TensorFlow",
     ],
     "databases_&_engines": [
-        "PostgreSQL", "AlloyDB", "MongoDB", "DynamoDB", 
-        "Snowflake", "BigQuery", "Redshift", "DuckDB", "RocksDB"
+        "PostgreSQL",
+        "AlloyDB",
+        "MongoDB",
+        "DynamoDB",
+        "Snowflake",
+        "BigQuery",
+        "Redshift",
+        "DuckDB",
+        "RocksDB",
     ],
     "cloud_&_platform": {
-        "kubernetes": ["Custom Operators & CRDs (Kopf)", "CEL Admission Policies", "Docker", "Terraform"],
+        "kubernetes": [
+            "Custom Operators & CRDs (Kopf)",
+            "CEL Admission Policies",
+            "Docker",
+            "Terraform",
+        ],
         "aws": ["S3", "EMR", "Glue", "Lambda", "Athena", "Redshift", "Bedrock"],
         "gcp": ["BigQuery", "Dataproc", "Dataflow", "Composer", "BigLake", "Vertex AI"],
         "azure": ["ADLS", "ADF", "Azure AI Foundry"],
-        "platforms": ["Databricks", "GitHub Actions", "FastAPI", "Streamlit"]
-    }
+        "platforms": ["Databricks", "GitHub Actions", "FastAPI", "Streamlit"],
+    },
 }
 ```
 
@@ -102,3 +133,5 @@ pavel = {
 
 - 💼 **Open to:** Technical discussions, open-source collaborations, and architectural deep-dives in Data Platforms, Stateful Streaming, FinOps, and Agentic AI.
 - 💬 **Reach out:** [LinkedIn](https://www.linkedin.com/in/pavel-chowdhury)
+
+<!-- sync check: 2026-12-26 -->
