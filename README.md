@@ -97,6 +97,7 @@ pavel = {
 
 ---
 
+
 ## 📫 Let's Connect!
 
 - 💼 **Open to:** Technical discussions, open-source collaborations, and architectural deep-dives in Data Platforms, Stateful Streaming, FinOps, and Agentic AI.
