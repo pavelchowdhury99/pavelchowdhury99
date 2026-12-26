@@ -134,4 +134,4 @@ pavel = {
 - 💼 **Open to:** Technical discussions, open-source collaborations, and architectural deep-dives in Data Platforms, Stateful Streaming, FinOps, and Agentic AI.
 - 💬 **Reach out:** [LinkedIn](https://www.linkedin.com/in/pavel-chowdhury)
 
-<!-- sync check: 2026-12-26 -->
+<!-- sync check: 2026-12-26 #2 -->
