@@ -1,4 +1,6 @@
-# Hello 👋 I'm Pavel Chowdhury
+<h1 align="center">Hello 👋 I'm Pavel Chowdhury</h1>
+
+<p align="center"><strong>Real-time streaming · Lakehouses · Kubernetes · GenAI infrastructure</strong></p>
 
 <div align="center">
   
@@ -11,7 +13,7 @@
 
 ## 🚀 About Me
 
-I'm a **Senior Data & AI Platform Engineer** with **6+ years of experience** scaling real-time streaming platforms, cloud lakehouses, and enterprise Generative AI infrastructure. Currently working on core data and AI platform capabilities at Maersk, with earlier experience across Walmart Global Tech, FairMoney, and Unacademy.
+I'm a **Senior Data & AI Platform Engineer** with **6+ years of experience** scaling real-time streaming platforms, cloud lakehouses, and enterprise Generative AI infrastructure, with a soft spot for making them cheaper to run. Currently working on core data and AI platform capabilities at Maersk, with earlier experience across Walmart Global Tech, FairMoney, and Unacademy.
 
 <!-- Currently building mission-critical data and AI platforms at **Maersk**, with prior impact across **Walmart Global Tech**, **FairMoney**, and **Unacademy**. -->
 
@@ -54,62 +56,18 @@ I'm a **Senior Data & AI Platform Engineer** with **6+ years of experience** sca
 
 ## 🛠️ Tech Arsenal
 
-```python
-pavel = {
-    "languages": ["Python", "Scala", "Java", "SQL", "JavaScript"],
-    "streaming_&_data_eng": [
-        "Apache Spark (Structured Streaming)",
-        "Apache Flink",
-        "Apache Kafka",
-        "Airflow",
-        "dbt",
-        "Presto/Trino",
-        "Dremio",
-        "Polars",
-        "Dask",
-    ],
-    "lakehouses_&_formats": [
-        "Apache Iceberg",
-        "Delta Lake",
-        "Apache Hudi",
-        "Apache Paimon",
-        "Nessie",
-    ],
-    "ai_ml_&_agents": [
-        "LangGraph",
-        "LangChain",
-        "Model Context Protocol (MCP / FastMCP)",
-        "LightRAG",
-        "MLflow",
-        "DeepEval",
-        "PyTorch",
-        "TensorFlow",
-    ],
-    "databases_&_engines": [
-        "PostgreSQL",
-        "AlloyDB",
-        "MongoDB",
-        "DynamoDB",
-        "Snowflake",
-        "BigQuery",
-        "Redshift",
-        "DuckDB",
-        "RocksDB",
-    ],
-    "cloud_&_platform": {
-        "kubernetes": [
-            "Custom Operators & CRDs (Kopf)",
-            "CEL Admission Policies",
-            "Docker",
-            "Terraform",
-        ],
-        "aws": ["S3", "EMR", "Glue", "Lambda", "Athena", "Redshift", "Bedrock"],
-        "gcp": ["BigQuery", "Dataproc", "Dataflow", "Composer", "BigLake", "Vertex AI"],
-        "azure": ["ADLS", "ADF", "Azure AI Foundry"],
-        "platforms": ["Databricks", "GitHub Actions", "FastAPI", "Streamlit"],
-    },
-}
-```
+| Area | Tools |
+| :--- | :--- |
+| **💻 Languages** | `Python` `Scala` `Java` `SQL` `JavaScript` |
+| **🌊 Streaming & Data Eng** | `Apache Spark (Structured Streaming)` `Apache Flink` `Apache Kafka` `Airflow` `dbt` `Presto/Trino` `Dremio` `Polars` `Dask` |
+| **🏞️ Lakehouses & Formats** | `Apache Iceberg` `Delta Lake` `Apache Hudi` `Apache Paimon` `Nessie` |
+| **🤖 AI, ML & Agents** | `LangGraph` `LangChain` `Model Context Protocol (MCP / FastMCP)` `LightRAG` `MLflow` `DeepEval` `PyTorch` `TensorFlow` |
+| **🗄️ Databases & Engines** | `PostgreSQL` `AlloyDB` `MongoDB` `DynamoDB` `Snowflake` `BigQuery` `Redshift` `DuckDB` `RocksDB` |
+| **☸️ Kubernetes & Infra** | `Custom Operators & CRDs (Kopf)` `CEL Admission Policies` `Docker` `Terraform` |
+| **☁️ AWS** | `S3` `EMR` `Glue` `Lambda` `Athena` `Redshift` `Bedrock` |
+| **☁️ GCP** | `BigQuery` `Dataproc` `Dataflow` `Composer` `BigLake` `Vertex AI` |
+| **☁️ Azure** | `ADLS` `ADF` `Azure AI Foundry` |
+| **🧰 Platforms** | `Databricks` `GitHub Actions` `FastAPI` `Streamlit` |
 
 ---
 
@@ -132,6 +90,6 @@ pavel = {
 ## 📫 Let's Connect!
 
 - 💼 **Open to:** Technical discussions, open-source collaborations, and architectural deep-dives in Data Platforms, Stateful Streaming, FinOps, and Agentic AI.
-- 💬 **Reach out:** [LinkedIn](https://www.linkedin.com/in/pavel-chowdhury)
+- 💬 **Reach out:** [LinkedIn](https://www.linkedin.com/in/pavel-chowdhury) | [Email](https://pavel-chowdhury.vercel.app/contact)
 
 <!-- sync check: 2026-12-26 #2 -->
