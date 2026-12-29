@@ -92,4 +92,4 @@ I'm a **Senior Data & AI Platform Engineer** with **6+ years of experience** sca
 - 💼 **Open to:** Technical discussions, open-source collaborations, and architectural deep-dives in Data Platforms, Stateful Streaming, FinOps, and Agentic AI.
 - 💬 **Reach out:** [LinkedIn](https://www.linkedin.com/in/pavel-chowdhury) | [Email](https://pavel-chowdhury.vercel.app/contact)
 
-<!-- sync check: 2026-12-26 #2 -->
+<!-- sync check: 2026-12-29 #1 -->
